@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+html5lib
+pandas
+numpy
+matplotlib
+sqlalchemy
+pymysql
+python-dotenv
+pytest
+jupyter

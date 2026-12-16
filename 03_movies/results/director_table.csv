@@ -1,0 +1,58 @@
+director,films,median_revenue,median_rating,n_finance
+Peter Jackson,9,926287400.0,7.1,9
+Sam Raimi,9,637817444.5,6.3,6
+Christopher Nolan,8,524669345.0,8.05,8
+Michael Bay,12,392141783.0,6.45,12
+Chris Columbus,11,358991681.0,6.9,9
+Bryan Singer,8,343710359.5,6.75,8
+Ron Howard,13,309492681.0,6.5,11
+Steven Spielberg,27,303788635.0,7.0,27
+M. Night Shyamalan,9,248118121.0,6.0,9
+Robert Zemeckis,13,244527583.0,6.9,13
+Brett Ratner,9,243400000.0,6.1,7
+Martin Campbell,8,219851172.0,6.25,7
+David Fincher,10,210658865.0,7.3,10
+Dennis Dugan,9,208257357.5,5.8,8
+Jay Roach,8,200781588.5,6.05,8
+Ang Lee,8,178043761.0,7.2,7
+Shawn Levy,11,171237996.5,6.0,10
+Garry Marshall,8,165335153.0,5.8,7
+Tony Scott,12,153776660.5,6.5,12
+Simon West,8,149705852.0,5.9,7
+Ivan Reitman,8,147780440.0,5.8,7
+Ridley Scott,16,143134874.5,6.5,16
+James Mangold,8,138349209.5,6.75,6
+Steven Soderbergh,13,137551594.0,6.4,13
+Phillip Noyce,9,134778479.5,6.4,8
+John McTiernan,10,130801835.0,6.5,8
+Tim Burton,14,120057058.0,6.75,14
+Paul W.S. Anderson,10,120013775.5,5.7,10
+Rob Cohen,9,115267375.0,5.8,9
+David O. Russell,8,104567029.5,6.5,6
+Adam Shankman,8,103867704.5,5.85,8
+Martin Scorsese,17,102000000.0,7.0,15
+Oliver Stone,14,100230832.0,6.7,13
+Joel Schumacher,13,96618699.0,6.3,13
+Clint Eastwood,20,94901832.5,7.0,20
+Antoine Fuqua,8,93703411.5,6.65,8
+Bobby Farrelly,11,83160734.0,5.9,11
+Woody Allen,18,73244881.0,6.6,9
+Joel Coen,11,71868327.0,7.1,9
+Lasse Hallstr\u00f6m,9,68341105.0,6.8,8
+Barry Levinson,13,67631903.0,6.45,9
+Harold Ramis,8,62357900.0,6.05,7
+Richard Donner,11,60922980.0,6.5,11
+Renny Harlin,15,58012095.0,5.75,14
+Tyler Perry,9,57231524.0,6.0,5
+Rob Reiner,11,55593722.5,7.05,10
+Francis Ford Coppola,11,47542841.0,6.9,9
+Stephen Frears,9,47126295.0,6.8,7
+Brian De Palma,12,43140629.5,6.4,12
+Wes Craven,10,41698158.0,6.1,10
+Stephen Herek,8,40485039.0,5.9,5
+Robert Rodriguez,15,40283321.0,6.2,15
+Donald Petrie,8,37505003.0,5.7,6
+Kevin Smith,9,32220525.5,6.1,8
+John Carpenter,10,19629760.0,6.65,9
+Spike Lee,12,18860723.0,7.2,8
+Neil Jordan,8,16900000.0,6.65,5
